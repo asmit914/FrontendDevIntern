@@ -1,0 +1,45 @@
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.tile {
+    border: 2px solid black;
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    align-items: center;
+}
+
+.Pic img {
+    border-radius: 50%;
+    width: 200px;
+    height: 250px;
+}
+
+h1{
+    color: black;
+    
+}
+h2 {
+    color: black;
+}
+
+p {
+    line-height: 1.5;
+    color: black;
+    justify-content: center;
+}
+
+li {
+    margin: 5px;
+}
+
+button {
+    padding: 8px 20px;
+    background-color: lightgray;
+    border: 1px solid black;
+    cursor: pointer;
+}
